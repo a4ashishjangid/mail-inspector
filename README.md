@@ -40,7 +40,7 @@ Uses stack trace checks (`debug_backtrace`) to identify which component initiate
 A lightweight automatic background retrying engine:
 * Failed outgoing emails are held in the queue.
 * A custom WP-Cron schedule (`every_fifteen_minutes`) runs automatically every 15 minutes to retry pending emails.
-* **Exponential Backoff**: Subsequent retries are delayed by $300 \times 2^{\text{retry\_count} - 1}$ seconds to prevent hitting provider rate limits.
+* **Exponential Backoff**: Subsequent retries are delayed dynamically (calculated as `300 * (2 ^ (attempt - 1))` seconds, e.g. 5 minutes for attempt 1, 10 minutes for attempt 2, 20 minutes for attempt 3, etc.) to prevent hitting provider rate limits.
 * Once a retried email succeeds, it updates the original log entry to `success` instead of writing duplicate rows, maintaining clean statistics.
 * Includes manual **"Retry Now"** triggers (both individual and bulk retry options).
 
