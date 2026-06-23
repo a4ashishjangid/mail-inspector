@@ -180,6 +180,8 @@ class AdminController {
 			'mail-inspector-settings' => array( 'label' => __( 'Settings', 'mail-inspector' ), 'icon' => 'admin-settings' ),
 		);
 
+		$pages = apply_filters( 'mail_inspector_sidebar_pages', $pages );
+
 		echo '<div class="mi-layout-wrapper">';
 		
 		// Render Sidebar.
