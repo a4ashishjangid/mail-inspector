@@ -6,6 +6,21 @@ Unlike traditional SMTP plugins that focus solely on email routing, Mail Inspect
 
 ---
 
+## 🚀 Upgrade to Mail Inspector Pro
+
+Take your email deliverability and troubleshooting to the next level with **Mail Inspector Pro**. The Pro version unlocks advanced capabilities designed for high-volume sites, eCommerce stores, and agencies.
+
+**Pro Exclusive Features:**
+* **Inbox Sandbox Mode**: Capture and inspect outgoing emails safely without actually sending them to the recipients. Perfect for staging environments and safely testing live automations!
+* **Advanced Source Detection**: Instantly identify exactly *which* plugin or theme triggered an email (e.g., WooCommerce, Sucuri, WPForms) using advanced call stack backtracing.
+* **Premium Pro Inbox**: A sleek, modern multi-row card feed to effortlessly view, search, and replay captured emails.
+* **WooCommerce Template Inspector**: See exactly which WooCommerce templates are being used for your transactional emails, and if your active theme is overriding them.
+
+**Need Pro Support or want to upgrade?** 
+Contact our dedicated Pro team at **[a4ashishjangid@gmail.com](mailto:a4ashishjangid@gmail.com)** or visit our official website to grab your Pro license!
+
+---
+
 ## 🌟 Core Features & Functionalities
 
 ### 1. SMTP Connection Tester
